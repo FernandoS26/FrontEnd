@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<head>
+ 
+    <title>A7. Eliminar Divs con JS (jquery)</title> 
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+
+    <style>
+        .tabla-contenedor {
+            width: 700px;
+            margin: 0 auto; 
+            border: 1px solid black;
+            font-family: Arial, sans-serif;
+        }
+
+        .encabezado {
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+            border-bottom: 1px solid black;
+            background-color: #f2f2f2;
+        }
+
+        .fila {
+            display: flex;
+            align-items: center; 
+            border-bottom: 1px solid black;
+        }
+
+
+        .fila:last-child {
+            border-bottom: none;
+        }
+
+        .celda {
+            flex: 1; /* Hace que las 3 columnas midan lo mismo */
+            text-align: center;
+            padding: 10px;
+            border-right: 1px solid black;
+        }
+
+        /* Quita el borde derecho de la última celda de cada fila */
+        .celda:last-child {
+            border-right: none;
+        }
+    </style>
+
+    <script>
+        function eliminarFoto(boton) {
+            if (confirm("¿Estás seguro de que deseas eliminar esta fila?")) {
+             
+                $(boton).closest('.fila').hide();
+            } else {
+                return false;
+            }
+        }
+    </script>
+</head>
+<body>
+    
+    <h1 style="text-align: center;">A7. Eliminar filas con JS (jquery)</h1> 
+
+    <div class="tabla-contenedor">
+        
+        <div class="encabezado">
+            Ligas del mundo
+        </div>
+
+        <div class="fila">
+            <div class="celda">
+                <div class="Foto">
+                    <a href="https://ligamx.net" target="_blank">
+                        <img src="MX.png" width="160" height="126" alt="Liga MX"/>
+                    </a>
+                </div>
+            </div>
+            <div class="celda">
+                <a href="https://ligamx.net" target="_blank">Liga MX</a>
+            </div>
+            <div class="celda">
+                <input type="button" value="Eliminar" onclick="eliminarFoto(this);">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div class="celda">
+                <a href="https://www.laliga.com/es-GB" target="_blank">
+                    <img src="Laliga.png" width="185" height="110" alt="LaLiga"/>
+                </a>
+            </div>
+            <div class="celda">
+                <a href="https://www.laliga.com/es-GB" target="_blank">LaLiga</a>
+            </div>
+            <div class="celda">
+                <input type="button" value="Eliminar" onclick="eliminarFoto(this);">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div class="celda">
+                <a href="https://www.premierleague.com" target="_blank">
+                    <img src="Premier.png" width="160" height="126" alt="Premier League"/>
+                </a>
+            </div>
+            <div class="celda">
+                <a href="https://www.premierleague.com" target="_blank">Premier League</a>
+            </div>
+            <div class="celda">
+                <input type="button" value="Eliminar" onclick="eliminarFoto(this);">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div class="celda">
+                <a href="https://www.bundesliga.com/es/bundesliga" target="_blank">
+                    <img src="Bundes.png" width="160" height="126" alt="Bundesliga"/>
+                </a>
+            </div>
+            <div class="celda">
+                <a href="https://www.bundesliga.com/es/bundesliga" target="_blank">Bundesliga</a>
+            </div>
+            <div class="celda">
+                <input type="button" value="Eliminar" onclick="eliminarFoto(this);">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div class="celda">
+                <a href="https://brasileirao.com.br" target="_blank">
+                    <img src="Brasil.png" width="125" height="126" alt="Brasileirao"/>
+                </a>
+            </div>
+            <div class="celda">
+                <a href="https://brasileirao.com.br" target="_blank">Brasileirao</a>
+            </div>
+            <div class="celda">
+                <input type="button" value="Eliminar" onclick="eliminarFoto(this);">
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>

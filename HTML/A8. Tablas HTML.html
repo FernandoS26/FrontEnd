@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<head>
+  
+    <title>A8. Tablas HTML
+    </title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+      
+        }
+
+       
+        .celda {
+            border: 1px solid black;
+            padding: 5px;
+            box-sizing: border-box;
+            background: white;
+        }
+
+        /* --- TABLA 01 --- */
+        .tabla-01 {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            grid-template-rows: 50px 750px;
+            width: 960px; height: 800px;
+        }
+        .t1-header { grid-column: span 2; }
+
+        /* --- TABLA 02 --- */
+        .tabla-02 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 50px 1fr 50px;
+            width: 960px; height: 800px;
+        }
+        .t2-full { grid-column: span 2; }
+
+        /* --- TABLA 03 --- */
+        .tabla-03 {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            grid-template-rows: 50px 1fr 1fr 50px;
+            width: 960px; height: 800px;
+        }
+        .t3-full { grid-column: span 2; }
+        .t3-sidebar { grid-row: 2 / span 2; }
+
+        /* --- TABLA 04 (MAESTRA) --- */
+        .tabla-04 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            width: 960px; height: 800px;
+            border: 1px solid #999;
+        }
+        .cuadrante {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 0.5px solid #ccc;
+        }
+
+        .mini {
+            transform: scale(0.25); 
+            transform-origin: center;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Tabla 01</h2>
+    <div class="tabla-01">
+        <div class="celda t1-header" style="text-align: center;">Tabla 1</div>
+        <div class="celda" style="text-align: center;">Si</div>
+        <div class="celda" style="text-align: center;">No</div>
+    </div>
+
+    <h2>Tabla 02</h2>
+    <div class="tabla-02">
+        <div class="celda t2-full" style="text-align: center;">  Tabla 2</div>
+        <div class="celda" style="text-align: center;">Celda 1</div>
+        <div class="celda"style="text-align: center;">Celda 2</div>
+        <div class="celda t2-full" style="text-align: center;"> Celda 3</div>
+    </div>
+
+    <h2>Tabla 03</h2>
+    <div class="tabla-03">
+        <div class="celda t3-full" style="text-align: center;">Tabla 3</div>
+        <div class="celda t3-sidebar" style="text-align: center;">Celda 1</div>
+        <div class="celda" style="text-align: center;">Celda 2</div>
+        <div class="celda" style="text-align: center;">Celda 3</div>
+        <div class="celda t3-full" style="text-align: center;">Celda 4</div>
+    </div>
+
+    <h2>Tabla 04</h2>
+    <div class="tabla-04">
+        
+        <div class="cuadrante">
+            <div class="tabla-01 mini">
+                <div class="celda t1-header"></div><div class="celda"></div><div class="celda"></div>
+            </div>
+        </div>
+
+        <div class="cuadrante">
+            <div class="tabla-02 mini">
+                <div class="celda t2-full"></div><div class="celda"></div><div class="celda"></div><div class="celda t2-full"></div>
+            </div>
+        </div>
+
+        <div class="cuadrante">
+            <div class="tabla-03 mini">
+                <div class="celda t3-full"></div><div class="celda t3-sidebar"></div><div class="celda"></div><div class="celda"></div><div class="celda t3-full"></div>
+            </div>
+        </div>
+
+        <div class="cuadrante">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; width: 240px; height: 200px;">
+                <div class="celda"></div><div class="celda"></div>
+                <div class="celda"></div><div class="celda"></div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

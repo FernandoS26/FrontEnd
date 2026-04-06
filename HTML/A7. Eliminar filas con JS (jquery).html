@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+		<h1>A7. Eliminar filas con JS (jquery)</h1> 
+		<title>A7. Eliminar filas con JS (jquery)</title> 
+		<script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+
+    <script>
+     function eliminarFoto(boton) {
+    if (confirm("¿Estás seguro de que deseas eliminar esta fila?")) {
+        $(boton).closest('tr').hide();
+    } else {
+        return false;
+    }
+  }
+    </script>
+
+	</head>
+	<body>
+	
+	<table  align="center" border="1" width="700" height="800">
+		<tr>
+            <th colspan="3">Ligas del mundo</th>
+		</tr>
+		<tr>
+			<td align="center"><div class="Foto"><a href="https://ligamx.net" target="_blank"><img src="MX.png" width="160" height="126"/></a></div></td>
+			<td align="center"><a href="https://ligamx.net" target="_blank">Liga MX</a></td>
+			<td align="center"><div> <input type="button" value="Eliminar" onclick="eliminarFoto(this);"></div></td>
+		</tr>
+
+		<tr>
+			<td align="center"><a href="https://www.laliga.com/es-GB" target="_blank"><img src="Laliga.png" width="185" height="110"/></a></td>
+			<td align="center"><a href="https://www.laliga.com/es-GB" target="_blank">LaLiga</a></td>
+			<td align="center"><div> <input type="button" value="Eliminar" onclick="eliminarFoto(this);"></div></td>
+		</tr>
+
+		<tr>
+			<td align="center"><a href="https://www.premierleague.com" target="_blank"><img src="Premier.png" width="160" height="126"/></a></td>
+			<td align="center"><a href="https://www.premierleague.com" target="_blank">Premier League</a></td>
+			<td align="center"><div> <input type="button" value="Eliminar" onclick="eliminarFoto(this);"></div></td>
+		</tr>
+
+		<tr>
+			<td align="center"><a href="https://www.bundesliga.com/es/bundesliga" target="_blank"><img src="Bundes.png" width="160" height="126" /></a></td>
+			<td align="center"><a href="https://www.bundesliga.com/es/bundesliga" target="_blank">Bundesliga</a></td>
+			<td align="center"><div> <input type="button" value="Eliminar" onclick="eliminarFoto(this);"></div></td>
+		</tr>
+
+		<tr>
+			<td align="center"><a href="https://brasileirao.com.br" target="_blank"><img src="Brasil.png" width="125" height="126"/></a></td>
+			<td align="center"><a href="https://brasileirao.com.br" target="_blank">Brasileirao</a></td>
+			<td align="center"><div> <input type="button" value="Eliminar" onclick="eliminarFoto(this);"></div></td>
+		</tr>
+	
+	</table>
+	
+	
+	</body>
+</html>

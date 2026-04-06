@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .historia {
+            display: flex;
+            gap: 15px;
+            justify-content: space-between;
+            flex-direction: column;
+            color: white;
+            width: 120px;
+            height: 200px;
+            border-radius: 10px;
+            padding: 10px;
+            background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .foto-perfil {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: royalblue;
+            border: 3px solid #0866FF;
+
+        }
+        .texto-h{
+            font-family: sans-serif;
+            font-weight: bold;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+        }
+        .contenedor-historias{
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            margin-top: 20px;
+
+        }
+        .boton-mas{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #0866FF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            
+        }
+        .historia:hover{
+            cursor: pointer;
+            opacity: 0.8;
+        }
+        .crear-historia{
+            background-image: none;
+            background-color: rgb(126, 126, 126);
+            color:black;
+
+        }
+        .menu-navegacion{
+            display: flex;
+            justify-content: space-between;
+            height: 70px;
+            align-items: center;
+            background-color: rgb(250, 250, 250);
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 1);
+        }
+        body {
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body bgcolor="#f0f2f5">
+  <div class="menu-navegacion">
+        <div class="boton-inicio">Inicio</div>
+        <div class="boton-cerrar">Cerrar sesion</div>
+  </div>
+    <div class="contenedor-historias">
+        <div class="historia crear-historia">   
+            <div class="boton-mas">+</div>
+            <div class="texto-h">Crear historia</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Fernando</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+         <div class="historia">   
+             <div class="foto-perfil"></div>
+            <div class="texto-h">Maritza</div>
+         </div>
+    </div>
+       
+
+</body>
+
+</html>
